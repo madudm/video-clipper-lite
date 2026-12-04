@@ -1,5 +1,6 @@
 ---
 name: video-clipper-lite
+version: 1.0.1
 description: Turn a long talking video (podcast, interview, talk, tutorial, YouTube link or local file) into up to 3 vertical short clips with captions. Finds the best moments, cuts on the hook, crops to 9:16 and adds word-timed captions. Use this skill whenever the user gives a video link or file and wants clips, shorts, reels, TikToks, highlights or "the best moments", or says "clip this".
 ---
 

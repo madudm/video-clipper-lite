@@ -31,15 +31,29 @@ Everything runs on your own computer with free tools, so there are no per-minute
 
 You need [Claude Code](https://claude.com/claude-code) and Python 3.10 or newer, on Windows or Mac.
 
-1. Download this repository (green **Code** button → **Download ZIP**) and unzip it, or clone it:
-   ```
-   git clone https://github.com/madudm/video-clipper-lite ~/.claude/skills/video-clipper-lite
-   ```
-2. Make sure the folder is at `~/.claude/skills/video-clipper-lite` (Windows: `C:\Users\<you>\.claude\skills\video-clipper-lite`) with `SKILL.md` directly inside it.
-3. Open Claude Code in an empty folder and say:
-   > Set up the video-clipper-lite skill on this computer. Follow its references/setup.md.
+**1. Get the skill.** Pick one way.
 
-   Claude installs FFmpeg and the Python packages for you.
+From [SkillHQ](https://skillhq.dev/skills/ENTzolto/video-clipper-lite) (needs Node.js 18 or newer and a free SkillHQ account):
+
+```
+npm install -g @skill-hq/cli
+skillhq auth login
+skillhq install ENTzolto/video-clipper-lite
+```
+
+Or from [GitHub](https://github.com/madudm/video-clipper-lite):
+
+```
+git clone https://github.com/madudm/video-clipper-lite ~/.claude/skills/video-clipper-lite
+```
+
+No git? On the GitHub page, click the green **Code** button → **Download ZIP**, then unzip it to `~/.claude/skills/video-clipper-lite` (Windows: `C:\Users\<you>\.claude\skills\video-clipper-lite`) with `SKILL.md` directly inside it.
+
+**2. Set it up.** Open Claude Code in an empty folder and say:
+
+> Set up the video-clipper-lite skill on this computer. Follow its references/setup.md.
+
+Claude installs FFmpeg and the Python packages for you.
 
 ## Use
 
